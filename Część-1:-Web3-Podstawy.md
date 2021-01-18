@@ -1,0 +1,2 @@
+Ta część wyjaśni podstawowe elementy składowe Web3. Przedstawi podstawowe zasady Web3: Bitcoin i inne sieci typu blockchain, w tym alternatywne systemy współdzielonych ksiąg rachunkowych, rolę kryptografii i cyfrowych tożsamości zorientowanych na użytkownika, lecz bez zagłębiania się we wszystkie szczegóły, gdyż wykraczałoby to daleko poza zakres niniejszej książki. 
+Każdy czytelnik, który chce dowiedzieć się więcej, powinien zapoznać się ze źródłami podanymi na końcu każdego rozdziału.
