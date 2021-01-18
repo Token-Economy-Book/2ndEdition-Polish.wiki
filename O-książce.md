@@ -1,0 +1,7 @@
+Książka ta jest próbą podsumowania istniejącej wiedzy na temat sieci typu blockchain i innych rozproszonych/współdzielonych ksiąg rachunkowych jako podstawy Web3 i myślenia postformalnego o społeczno-gospodarczych implikacjach aplikacji Web3, od inteligentnych umów, tokenów, DAO (Data Access Object – komponent dostarczający jednolity interfejs do komunikacji między aplikacją a źródłem danych), do koncepcji pieniądza, ekonomii, zarządzania i finansów zdecentralizowanych (DeFi). 
+Ta książka  bazuje na działaniach edukacyjnych, które rozpoczęliśmy w BlockchainHub, InfoHub i ThinkingHub z siedzibą w Berlinie, w celu uczynienia Web3 dostępnym dla szerokiej publiczności.
+
+Blockchainhub.net był pierwszą stroną internetową, która systematycznie kompilowała i rozpowszechniała wiedzę o Blockchain i Web3 wśród ogółu społeczeństwa i działała od 2015 roku, najpierw z serią postów na blogu, które później zostały skompilowane i z nadanym kontekstem w Blockchain Handbook, dostępnym za darmo. 
+
+Token Economy opiera się na rezultatach poprzednich działań i idzie o krok dalej: koncentruje się teraz na tokenach jako atomowej jednostce Web3. 
+Podstawowa struktura drugiego wydania tej książki jest taka sama jak wydania pierwszego, z nieco zaktualizowaną treścią istniejących rozdziałów, drobnymi poprawkami, poprawioną terminologią i czterema dodatkowymi rozdziałami: "Tożsamości użytkownika", "Tokeny prywatności", "Wypożyczanie tokenów" oraz "Jak zaprojektować system tokenów".
