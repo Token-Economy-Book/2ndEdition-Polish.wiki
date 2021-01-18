@@ -15,8 +15,6 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[Jak czytać tą książkę]]
 
-*[[Wstęp]]
-
 *[[Wprowadzenie]]
 
 **[[Część 1: Web3 Podstawy]]**
