@@ -19,7 +19,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 **[[Część 1: Web3 Podstawy]]**
 
-*[[Tokenowe Sieci: Web3, Statusowa Sieć]]
+*[[Tokenowe Sieci, Web3: sieć pamiętająca wszystkie poprzednie wydarzenia, informacje i interakcje pomiędzy użytkownikami.]]
 
 *[[ Śledzenie Trasy Tokenów: Bitcoin, Blockchain, & Inne Współ-zarządzane Księgi Rachunkowe]]
 
@@ -68,7 +68,7 @@ This license allows reusers to distribute, remix, adapt, and build upon the mate
 
 *[[Jak zaprojektować System Tokenów]]
 
-**[[Aneks
+**[[Aneks]]
 
 *[[Pochodzenie Bitcoin i Web3]]
 
