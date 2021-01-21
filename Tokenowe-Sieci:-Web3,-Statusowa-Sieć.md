@@ -23,7 +23,7 @@ Jest to możliwe, ale tak kosztowne, że nieopłacalne.
 ***
 ![History of the Web](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/13_HistroyOfWeb.png) 
 ***
-[Centralized vs. Distributed](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/10_ClientServer_DataMon_DataDemocracy_CentralizedvsDistributed.png)
+![Centralized vs. Distributed](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/10_ClientServer_DataMon_DataDemocracy_CentralizedvsDistributed.png)
 ***
 
 
