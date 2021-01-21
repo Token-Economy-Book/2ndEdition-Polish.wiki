@@ -1,6 +1,4 @@
-## Tokenowe Sieci- Web3: sieć pamiętająca wszystkie poprzednie wydarzenia, informacje  i interakcje pomiędzy użytkownikami.
-
-
+### Tokenowe Sieci - Web3: sieć pamiętająca wszystkie poprzednie wydarzenia, informacje i interakcje pomiędzy użytkownikami.
 > _Jeśli założymy, że WWW zrewolucjonizował informacje, a Web2 zrewolucjonizował interakcje, to Web3 ma potencjał by zrewolucjonizować umowy i wymianę wartości. Web3 zmienia struktury danych w back-end Internetu (niewidoczna dla użytkownika część programu, która posiada dostęp do wymaganych zasobów i udostępnia je aplikacji front-end), wprowadzając uniwersalną powierzchnię, często poprzez zachęcanie użytkowników sieciowych za pomocą tokena. Konstrukcja główna sieci Web3 reprezentuje szereg sieci blokowych lub podobnych współdzielonych ksiąg rachunkowych._
 
 Internet, który dziś mamy, jest wadliwy. Nie kontrolujemy naszych danych, ani nie posiadamy rodzimej powierzchni wartości dla umów. Po trzydziestu latach masowego wdrażania Internetu, architektura naszych danych nadal opiera się na koncepcji pojedynczego komputera, gdzie dane są przechowywane i zarządzane centralnie na jakimś serwerze, a następnie wysyłane lub pobierane przez jakiegoś klienta/użytkownika. Za każdym razem, gdy wchodzimy w interakcję z kimś przez Internet, kopie naszych danych są wysyłane na serwer dostawcy usług, i za każdym razem, gdy to się dzieje, my tracimy kontrolę nad naszymi danymi. 
