@@ -100,80 +100,54 @@ Aplikacja zdecentralizowana to klient łańcucha blokowego zwany "portfelem". Wy
 
 * Ehrsam, Fred; “The dApp Developer Stack: The Blockchain Industry Barometer”, Apr 30, 2017, retrieved from:[ https://medium.com/@FEhrsam/the-dapp-developer-stack-the-blockchain-industry-barometer-8d55ec1c7d4](https://medium.com/%2540FEhrsam/the-dapp-developer-stack-the-blockchain-industry-barometer-8d55ec1c7d4)
 
+* Gaúcho Pereira Felipe Gaúcho: “The Web3 Video Stack Charting the infrastructure for a decentralized mediaverse!”Aug 16, 2018, retrieved from: [https://tokeneconomy.co/web3videostack-c423481c32a5](https://tokeneconomy.co/web3videostack-c423481c32a5)
 
-## * Gaúcho Pereira Felipe Gaúcho: “The Web3 Video Stack Charting the infrastructure for a decentralized mediaverse!”Aug 16, 2018, retrieved from: [https://tokeneconomy.co/web3videostack-c423481c32a5](https://tokeneconomy.co/web3videostack-c423481c32a5)
+* Gillies, James; Cailliau, Robert: “How the Web was Born: The Story of the World Wide Web”, Oxford University Press, 2000, retrieved from [https://books.google.de/books?id=pIH-JijUNS0C&lpg=PA25&ots=MKZj0F7pJN&pg=PA25&redir_esc=y#v=onepage&q&f=false](https://books.google.de/books?id=pIH-JijUNS0C&lpg=PA25&ots=MKZj0F7pJN&pg=PA25&redir_esc=y#v=onepage&q&f=false)
 
+* Koblitz, N.: „Elliptic curve cryptosystems“. Mathematics of Computation. 48 (177): 203–209, 1987
 
-## * Gillies, James; Cailliau, Robert: “How the Web was Born: The Story of the World Wide Web”, Oxford University Press, 2000, retrieved from [https://books.google.de/books?id=pIH-JijUNS0C&lpg=PA25&ots=MKZj0F7pJN&pg=PA25&redir_esc=y#v=onepage&q&f=false](https://books.google.de/books?id=pIH-JijUNS0C&lpg=PA25&ots=MKZj0F7pJN&pg=PA25&redir_esc=y#v=onepage&q&f=false)
+* Laplante, Philip A.: “Dictionary of Computer Science, Engineering and Technology”, 2000, CRC Press. p. 466.
 
+* McConaghy, Trent: “Blockchain Infrastructure Landscape: A First Principles Framing Manifesting Storage, Computation, and Communications”, Jul 15, 2017, retrieved from: [https://medium.com/@trentmc0/blockchain-infrastructure-landscape-a-first-principles-framing-92cc5549bafe](https://medium.com/@trentmc0/blockchain-infrastructure-landscape-a-first-principles-framing-92cc5549bafe)
 
-## * Koblitz, N.: „Elliptic curve cryptosystems“. Mathematics of Computation. 48 (177): 203–209, 1987
+* Miller, V.; “Use of elliptic curves in cryptography”. CRYPTO. Lecture Notes in Computer Science. 85. pp. 417–426, 1985
 
+* Misra, Jayadev: “A Discipline of Multiprogramming: Programming Theory for Distributed Applications” Springer, 2001.
 
-## * Laplante, Philip A.: “Dictionary of Computer Science, Engineering and Technology”, 2000, CRC Press. p. 466.
+* Monegro, Joel: “Fat Protocols”, Aug 8, 2016, retrieved from: [https://www.usv.com/blog/fat-protocols](https://www.usv.com/blog/fat-protocols)
 
+* Nakamoto, Satoshi: „Bitcoin: A Peer-to-Peer Electronic Cash System,“ Bitcoin.org, 2008, Archived from the original on 20 March 2014, retrieved from: [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf)
 
-## * McConaghy, Trent: “Blockchain Infrastructure Landscape: A First Principles Framing Manifesting Storage, Computation, and Communications”, Jul 15, 2017, retrieved from: [https://medium.com/@trentmc0/blockchain-infrastructure-landscape-a-first-principles-framing-92cc5549bafe](https://medium.com/@trentmc0/blockchain-infrastructure-landscape-a-first-principles-framing-92cc5549bafe)
+* N.N.: “Web3 Foundation - Website,” retrieved from: [https://web3.foundation/](https://web3.foundation/)
 
+* N.N.: “Comprehensive wiki of generalised Web3 stack,” retrieved, Sept 10, 2018: [https://github.com/w3f/Web3-wiki/wiki](https://github.com/w3f/Web3-wiki/wiki)
 
-## * Miller, V.; “Use of elliptic curves in cryptography”. CRYPTO. Lecture Notes in Computer Science. 85. pp. 417–426, 1985
+* Pon, Bruce: “Blockchain will usher in the era of decentralised computing”, Apr 15, 2016, retrieved from: [https://blog.bigchaindb.com/blockchain-will-usher-in-the-era-of-decentralised-computing-7f35e94af0b6](https://blog.bigchaindb.com/blockchain-will-usher-in-the-era-of-decentralised-computing-7f35e94af0b6)
 
+* Samani, Kyle: “The Web3 Stack”, July 10, 2018, retrieved from: [https://multicoin.capital/2018/07/10/the-web3-stack/](https://multicoin.capital/2018/07/10/the-web3-stack/)
 
-## * Misra, Jayadev: “A Discipline of Multiprogramming: Programming Theory for Distributed Applications” Springer, 2001.
+* Stallings, W.: “Computer Networking with Internet Protocols and Technology”, Pearson Education, 2004.
 
+* Tekisalp, Emre: “Understanding Web 3 — A User Controlled Internet. Coinbase breaks down the motivation and technology behind the development of Web 3”, Coinbase, Aug 29, 2018, retrieved from : [https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3](https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3)
 
-## * Monegro, Joel: “Fat Protocols”, Aug 8, 2016, retrieved from: [https://www.usv.com/blog/fat-protocols](https://www.usv.com/blog/fat-protocols)
+* Thomas, John; Mantri, Pam: "Complex Adaptive Blockchain Governance", MATEC Web of Conferences 223, 01010 (2018) https://doi.org/10.1051/matecconf/201822301010 ICAD 2018, , retrieved from:  [https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf](https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf)
 
+* Tual, Stephan: “Web 3.0 Revisited — Part One: “Across Chains and Across Protocols”, May 26, 2017: [https://blog.stephantual.com/web-3-0-revisited-part-one-across-chains-and-across-protocols-4282b01054c5](https://blog.stephantual.com/web-3-0-revisited-part-one-across-chains-and-across-protocols-4282b01054c5)
 
-## * Nakamoto, Satoshi: „Bitcoin: A Peer-to-Peer Electronic Cash System,“ Bitcoin.org, 2008, Archived from the original on 20 March 2014, retrieved from: [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf)
+* Vinton G. Cerf; Robert E. Kahn (May 1974). „A Protocol for Packet Network Intercommunication“. IEEE Transactions on Communications. 22 (5): 637–648. doi:10.1109/tcom.1974.
 
+* Wolpert, John: “Bring on the Stateful Internet”, Aug 2, 2018, retrieved from: [https://media.consensys.net/bring-on-the-stateful-internet-d589adc7bb65](https://media.consensys.net/bring-on-the-stateful-internet-d589adc7bb65)
 
-## * N.N.: “Web3 Foundation - Website,” retrieved from: [https://web3.foundation/](https://web3.foundation/)
+* Wood, Gavin: “ĐApps: What Web 3.0 Looks Like”, April 17. 2014, retrieved from: [http://gavwood.com/dappsweb3.html](http://gavwood.com/dappsweb3.html)
 
+* Filecoin: [https://filecoin.io/](https://filecoin.io/)
 
-## * N.N.: “Comprehensive wiki of generalised Web3 stack,” retrieved, Sept 10, 2018: [https://github.com/w3f/Web3-wiki/wiki](https://github.com/w3f/Web3-wiki/wiki)
+* Golem: [https://golem.netw](https://golem.network/)
 
+* IPFS: [https://ipfs.io/](https://ipfs.io/)
 
-## * Pon, Bruce: “Blockchain will usher in the era of decentralised computing”, Apr 15, 2016, retrieved from: [https://blog.bigchaindb.com/blockchain-will-usher-in-the-era-of-decentralised-computing-7f35e94af0b6](https://blog.bigchaindb.com/blockchain-will-usher-in-the-era-of-decentralised-computing-7f35e94af0b6)
+* SIA: [https://sia.tech/](https://sia.tech/)
 
+* Storj: [https://storj.io](https://storj.io)
 
-## * Samani, Kyle: “The Web3 Stack”, July 10, 2018, retrieved from: [https://multicoin.capital/2018/07/10/the-web3-stack/](https://multicoin.capital/2018/07/10/the-web3-stack/)
-
-
-## * Stallings, W.: “Computer Networking with Internet Protocols and Technology”, Pearson Education, 2004.
-
-
-## * Tekisalp, Emre: “Understanding Web 3 — A User Controlled Internet. Coinbase breaks down the motivation and technology behind the development of Web 3”, Coinbase, Aug 29, 2018, retrieved from : [https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3](https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3)
-
-
-## * Thomas, John; Mantri, Pam: "Complex Adaptive Blockchain Governance", MATEC Web of Conferences 223, 01010 (2018) https://doi.org/10.1051/matecconf/201822301010 ICAD 2018, , retrieved from:  [https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf](https://www.matec-conferences.org/articles/matecconf/pdf/2018/82/matecconf_icad2018_01010.pdf)
-
-
-## * Tual, Stephan: “Web 3.0 Revisited — Part One: “Across Chains and Across Protocols”, May 26, 2017: [https://blog.stephantual.com/web-3-0-revisited-part-one-across-chains-and-across-protocols-4282b01054c5](https://blog.stephantual.com/web-3-0-revisited-part-one-across-chains-and-across-protocols-4282b01054c5)
-
-
-## * Vinton G. Cerf; Robert E. Kahn (May 1974). „A Protocol for Packet Network Intercommunication“. IEEE Transactions on Communications. 22 (5): 637–648. doi:10.1109/tcom.1974.
-
-
-## * Wolpert, John: “Bring on the Stateful Internet”, Aug 2, 2018, retrieved from: [https://media.consensys.net/bring-on-the-stateful-internet-d589adc7bb65](https://media.consensys.net/bring-on-the-stateful-internet-d589adc7bb65)
-
-
-## * Wood, Gavin: “ĐApps: What Web 3.0 Looks Like”, April 17. 2014, retrieved from: [http://gavwood.com/dappsweb3.html](http://gavwood.com/dappsweb3.html)
-
-
-## * Filecoin: [https://filecoin.io/](https://filecoin.io/)
-
-
-## * Golem: [https://golem.netw](https://golem.network/)
-
-
-## * IPFS: [https://ipfs.io/](https://ipfs.io/)
-
-
-## * SIA: [https://sia.tech/](https://sia.tech/)
-
-
-## * Storj: [https://storj.io](https://storj.io)
-
-
-## _* Swarm: [https://swarm-guide.readthedocs.io/en/latest/](https://swarm-guide.readthedocs.io/en/latest/)_
+* Swarm: [https://swarm-guide.readthedocs.io/en/latest/](https://swarm-guide.readthedocs.io/en/latest/)_
