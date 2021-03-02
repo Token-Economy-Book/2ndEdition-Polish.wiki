@@ -265,37 +265,27 @@ Księgi współdzielone pozwalają na bezproblemową wymianę danych pomiędzy r
 
 ### Podsumowanie rozdziału\
 
-~
+~  \
 Sieci Blockchain to publiczne infrastruktury, które wspólnie prowadzą wspólną i współdzieloną księgę, gdzie niezmienne i zaszyfrowane kopie informacji są przechowywane na każdym komputerze w sieci. \
-~
+~  \
  Księga zawiera wszystkie transakcje kiedykolwiek dokonane. Transakcje są przechowywane w sposób zabezpieczony przed manipulacją: zmiana w bloku powoduje zmianę kolejnych bloków. Księga rachunkowa, przechowywana na wszystkich komputerach w sieci, gwarantuje, że każdy token jest przekazywany tylko raz. Działa ona jako cyfrowy notariusz i publicznie weryfikowalny znacznik czasu. \
-~ \
+~  \
 Wszyscy uczestnicy sieci mają jednakowy dostęp do tych samych danych w czasie rzeczywistym. Transakcje przetwarzane przez sieć są przezroczyste dla wszystkich uczestników i można je prześledzić wstecz do ich pochodzenia. \
-~ \
+~  \
 W przeciwieństwie do rozproszonych baz danych, łańcuchy blokowe pozwalają na rozproszoną kontrolę, gdzie różne strony, które nie mają do siebie zaufania, mogą dzielić się informacjami bez konieczności angażowania centralnego administratora. Algorytmiczna administracja logiką biznesową i zasadami zarządzania, z protokołami konsensusu i inteligentnymi kontraktami, zapewnia następny poziom automatyzacji naszych działań społeczno-gospodarczych. \
-~ \
+~  \
 Koncepcja blockchain (łańcucha blokowego) opiera się na idei sieci Osoab-doOsoby (P2P) i zapewnia uniwersalny zestaw danych, któremu mogą zaufać wszystkie podmioty, nawet jeśli mogą nie znać się lub nie ufać sobie nawzajem. Osoby i instytucje, które nie znają się lub nie ufają sobie nawzajem i mieszkają w różnych krajach, podlegają różnym jurysdykcjom i nie mają ze sobą prawnie wiążących umów, mogą teraz komunikować się przez Internet bez potrzeby korzystania z zaufanych stron trzecich, takich jak banki, platformy internetowe lub inne rodzaje instytucji rozliczeniowych.
-
-
-# ~ \
+~  \
 Pomysły dotyczące kryptograficznie zabezpieczonych sieci P2P były dyskutowane w środowisku akademickim na różnych etapach ewolucji od lat 80. Jednak przed pojawieniem się Bitcoin nigdy nie było praktycznej realizacji sieci P2P, która pozwoliłaby uniknąć problemu podwójnego wydatkowania, bez potrzeby korzystania z zaufanych pośredników gwarantujących wymianę wartości.
-
-
-# ~ \
+~  \
 Problem “podwójnego wydatkowania" odnosi się do faktu, że w obecnym Internecie pieniądze cyfrowe, w formie pliku, mogą być kopiowane, a kopie tego samego pliku cyfrowego mogą być wysyłane z jednego komputera do wielu innych komputerów w tym samym czasie.
-
-
-# ~ \
+~  \
 Mechanizmy konsensusu, takie jak Dowód-na-Działanie, pozwalają na współdzieloną kontrolę. Są one oparte na połączeniu bodźców ekonomicznych i kryptografii. Stosowana Teoria Gier jest wykorzystywana do nagradzania podmiotów sieciowych za pomocą natywnego tokena sieciowego. Ten mechanizm nagradzania jest zaprojektowany w taki sposób, że oszukiwanie sieci jest ekonomicznie niewykonalne. Utrudnia on w ogromnym stopniu fałszowanie łańcucha blokowego, ze względu na ogromną ilość mocy obliczeniowej, która byłaby do tego potrzebna.
-
-
-# ~ \
+~  \
 W przeciwieństwie do sieci publicznych i wymagających pozwolenia na korzystanie, sieci z pozwoleniem na korzystanie są tylko zaproszone, co oznacza, że wszystkie walidatory są członkami konsorcjum.
-
-
-# ~ \
+~  \
 "Księga współdzielona" pojawiła się jako nadrzędny termin używany do opisu technologii, które dystrybuują dane lub informacje wśród wszystkich tych, którzy ich używają, niezależnie od tego, czy jest ona (księga) z pozwoleniem na korzystanie czy bez wymaganego zezwolenia na korzystanie, i niezależnie od  mechanizmów konsensusu lub struktur danych.
-~
+~  \
 
 
 ### Chapter References & Further Reading
