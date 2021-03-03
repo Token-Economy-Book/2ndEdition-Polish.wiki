@@ -16,13 +16,9 @@ Koncepcja "łańcucha bloków" blockchain została wprowadzona w białej księdz
 
 <span style="text-decoration:underline;">Tokeny</span>: Termin "token" jest po prostu metaforą. W przeciwieństwie do tego, co mogłaby sugerować metafora, token nie reprezentuje pliku cyfrowego, który jest przesyłany z jednego urządzenia do drugiego. Zamiast tego przejawia się on jako wpis w księdze, który należy do jakiegoś adresu w blockchain. Tylko osoba, która posiada klucz prywatny (hasło) dla tego adresu, może uzyskać dostęp do odpowiednich tokenów, przy użyciu oprogramowania portfelowego, które działa jako klient łańcucha blokowego (czytaj więcej: Część 1 - Zabezpieczenia tokenów: Kryptografia, Portfel). 
 
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
+***
+![Why is it called Blockchain](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/01_WhyIsItCalledBlockchain.png)
+***
 
 <span style="text-decoration:underline;">W przeciwieństwie do rozproszonych baz danych</span>, gdzie dane są rozproszone, ale zarządzane i kontrolowane przez jeden podmiot, sieci blockchain pozwalają na kontrolę współdzieloną. Różne osoby i instytucje, które nie mają do siebie zaufania, dzielą się informacjami, nie wymagając centralnego administratora.
 
@@ -32,15 +28,9 @@ Koncepcja "łańcucha bloków" blockchain została wprowadzona w białej księdz
 
 <span style="text-decoration:underline;">Transakcje Bitcoin</span>: Podczas korzystania z sieci Bitcoin, zamiast banku zatwierdzającego transakcje finansowe, wszystkie komputery w sieci sprawdzają swoje kopie księgi pod kątem ważności transakcji i wspólnie potwierdzają transakcje większością głosów. Żaden użytkownik nie jest zaufany bardziej niż jakikolwiek inny. Zamiast jednej zaufanej osoby trzeciej zatwierdzającej transakcje za pośrednictwem swoich serwerów z uprawnieniami (jedno głosowanie), sieć P2P komputerów z protokołem blokowym zatwierdza transakcje w drodze konsensusu (zgoda większościowa).
 
- 
-
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
+***
+![Like Spreadsheet Cloud & Behind The Blockchain Protocol](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/17_LikeSpreadsheetCloud_BehindTheBlockchainProtocol.png)
+***
 
 <span style="text-decoration:underline;">Protokół</span> jest zbiorem reguł i procesów, które określają, w jaki sposób wszystkie (anonimowe) węzły w sieci mogą osiągnąć porozumienie co do rzeczywistego stanu sieci. Protokół definiuje sposób, w jaki uczestnicy sieci współdziałają ze sobą: i) na jakich warunkach wysyłanie tokenów z punktu A do punktu B jest ważne; ii) nagrody ekonomicznej za zatwierdzanie transakcji z użyciem tokena kryptograficznego; iii) w jaki sposób odnosić się do tożsamości i podpisywać transakcje; oraz iv) kto decyduje o aktualizacji sieci.
 
@@ -65,15 +55,9 @@ Po raz pierwszy w historii obliczeń współzarządzanych protokół Bitcoin wpr
 
 Bezpieczeństwo zależy jednak od odporności przyjętych założeń co do tego, jak podmioty sieciowe będą reagować na bodźce ekonomiczne. Sposób, w jaki ludzie reagują na bodźce, jest od dawna przedmiotem badań w dziedzinie ekonomii. Krypto-ekonomia ma zatem wiele wspólnego z projektowaniem mechanizmów, czyli dziedziną ekonomii związaną z Teorią Gier. Teoria Gier analizuje strategiczne interakcje, które nazywane są grami. Próbuje ona zrozumieć najlepsze strategie dla każdego gracza, jeśli obaj gracze maksymalizują dla siebie najlepsze wyniki. Projekt mechanizmu definiuje pożądane wyniki i działa wstecz, aby stworzyć grę, która motywuje graczy do osiągnięcia pożądanego wyniku. Podczas gdy krypto-ekonomia jest interdyscyplinarna, jest to dyscyplina, która została rozwinięta głównie w społeczności informatycznej. Wydaje się, że jest jeszcze wiele miejsca na włączenie metod z różnych dyscyplin ekonomicznych i innych (więcej w następnym rozdziale i w części 4 - Tokeny Ukierunkowane).
 
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
-
-
+***
+![Why is it expensive to manipulate blockchain network transactions](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/02_WhyExpensiveToManipulateNetworktrans.png)
+***
 
 “Dowód-na-Działanie” (DoD) jest mechanizmem zgody / konsensusu / stosowanym w sieci Bitcoin i podobnych sieciach blockchain w celu zagwarantowania ważności transakcji tokenowej przesyłanej przez sieć. Mechanizm ten opiera się na założeniu, że wszystkie węzły sieci mogą być potencjalnie skorumpowane, a najmniej wspólnym mianownikiem są pieniądze. Dowód-na-Działanie jest zaprojektowany w taki sposób, że (i) jeśli wydajesz pieniądze i grasz według zasad, możesz zarabiać tokeny sieciowe; (ii) nie opłaca się oszukiwać, ponieważ górnictwo (ang. mining - wydobywać pokłady z ziemi, określenie używane w krypto-walutach w celu opisania pracy komputerów obliczeniowych - przypis tłumacza) wymaga specjalnego sprzętu komputerowego i zużywa ogromne ilości energii.
 
@@ -85,16 +69,9 @@ Znalezienie prawidłowej wartości hash wymaga pewnej pracy, w postaci czasu prz
 
 “Trudność" w znalezieniu tej wartości hash, a tym samym w stworzeniu bloku, musi się zmieścić w czasie, tak aby utrzymać czas wydobywania kolejnych bloków co 10 minut na względnie stałym poziomie. Jest on okresowo korygowany w zależności od tego, ile mocy obliczeniowej hash zostało uruchomione przez sieć górników. Jeśli blokady są tworzone w czasie krótszym niż 10 minut,[^2] zwiększa się trudność. Podobnie, jeśli blokady trwają dłużej niż 10 minut, trudność maleje. Trudność zwiększa się również wraz z poziomem konkurencji - liczbą innych komputerów konkurujących o walidację bloku.
 
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.png "image_tooltip")
-
-
-
-### 
+***
+![Why is the ledger tamper resistant?](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/14b_WhyIsLedgerTamperResistant.png)
+***
 
 
 ### Węzły sieciowe
@@ -111,6 +88,10 @@ Sieć Bitcoin jest (i) open source, (ii) publiczna, oraz (iii) nie wymagająca z
 
 W przeciwieństwie do węzłów górniczych, węzły pełne nie mają bezpośredniej motywacji ekonomicznej do zatwierdzania transakcji. Istnieją jednak pośrednie zachęty do prowadzenia pełnego węzła zamiast węzła lekkiego. W przypadku ewentualnej aktualizacji protokołu, uruchomienie pełnego węzła jest jedynym sposobem głosowania nad sposobem modernizacji sieci. Innym powodem do uruchomienia pełnego węzła jest wyższy stopień prywatności, ponieważ pełne węzły utrzymują pełną księgę i wszystkie dane transakcji na swoim własnym urządzeniu. Jest to zupełnie inny sposób działania niż lekkie węzły. Węzły lekkie polegają na serwerach stron trzecich w celu transmisji transakcji do sieci, co oznacza, że serwery tych stron trzecich znają historię transakcji węzła lekkiego.
 
+***
+![How Blocks Of Transactions Are Chained](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/14a_HowBlocksOfTransactionsAreChained.png)
+***
+
 
 ### Ataki sieciowe
 
@@ -126,14 +107,9 @@ Udany atak na 51% może mieć następujące skutki: Pozwoliłby on na (i) zmian�
 
 To, czego atak 51% nie może zrobić, to zmienić istniejących transakcji lub podrobić transakcji, np: (i) zmiana kwoty wysłanej w istniejącej transakcji; (ii) zmiana odbiorcy istniejącej transakcji; lub (iii) wysłanie czyichś tokenów bez ich zgody. Wynika to z faktu, że każda transakcja musi być podpisana prywatnym kluczem właściciela token/ów, a to nie może być ujawnione bez zgody większości sieci. Zmiana szczegółów w istniejącej transakcji spowodowałaby, że księga stałaby się "nielegalna", ponieważ byłaby w niej transakcja bez ważnego podpisu. Tego typu manipulacje można osiągnąć jedynie poprzez brutalne wymuszenie kluczy prywatnych podmiotu działającego w sieci. Alternatywnie, można by również złamać algorytm kryptograficzny (SHA), aby zaatakować sieć, dlatego też niezbędne jest zastosowanie algorytmów kryptograficznych, które zostały odpowiednio przetestowane pod kątem nacisków (czytaj więcej: Część 1 - Zabezpieczenia tokenów: Kryptografia).
 
-
-### 
-
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image5.png "image_tooltip")
-
+***
+![Blockchain Concept](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/11_BlockchainConcept.png)
+***
 
 
 ### Widły protokołu i podziały sieci
@@ -169,14 +145,9 @@ Sieci publiczne wykorzystują mechanizmy krypto-ekonomiczne (zaufanie przez mate
 
 Protokoły Blockchain i podobne współdzielone księgi działają na powierzchni Internetu i mogą być koncepcyjnie ujęte w kilka komponentów: (i) sieć fizyczna: reprezentowana przez sieć Osoba-do-Osoby (P2P) składającą się z komputerów, które korzystają z tego samego protokołu; (ii) protokół: określa zasady sieci i egzekwuje je w drodze konsensusu[^6] wszystkich węzłów sieciowych. Obejmuje to bodźce ekonomiczne związane z natywnym tokenem; (iii) księga: zarządzanie wszystkimi aktywami w formie współdzielonej i publicznej księgi rachunkowej obejmując wszystkie transakcje od bloku genesis do dnia dzisiejszego; (iv) identyfikacja i adresowanie: Aktywa należą do tych tożsamości, które muszą mieć adresy, abyśmy mogli przenosić wartości z jednej strony na drugą. Tożsamości te mogą być mniej lub bardziej anonimowe, w zależności od rodzaju zastosowanych algorytmów kryptograficznych; w przypadku sieci inteligentnych kontraktów, takich jak Ethereum, (v) inteligentne umowy zarządzają relacjami zaangażowanych podmiotów i reprezentują logikę biznesową lub zarządzania. 
 
-
-    
-
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image6.png "image_tooltip")
-
+***
+![Public Ledgers vs. Private Ledgers](https://github.com/Token-Economy-Book/PolishTranslation/blob/main/graphics/12_PublicPrivateLedgers.png)
+***
 
 
 ### Alternatywne mechanizmy konsensusu do D-n-D
@@ -206,18 +177,6 @@ Sieć "[Peercoin](https://peercoin.net/)" była pierwszym projektem, który wpro
 <span style="text-decoration:underline;">Kierunkowe Wykresy Acykliczne (DAG)</span>: istnieje cała seria protokołów wykorzystujących[ Kierunkowe Wykresy Acykliczne](https://en.wikipedia.org/wiki/Directed_acyclic_graph), takie jak "I[oTChain](https://iotchain.io/)", "[Byteball](https://obyte.org/)",[ "Nano](https://docs.nano.org/)"[ (Block Lattice)](https://docs.nano.org/integration-guides/the-basics/#block-lattice-design) i[ IOTA](https://www.iota.org) ([Tangle](https://www.iota.org/research/meet-the-tangle)). Mechanizm konsensusu DAG-ów różni się zasadniczo od łańcuchów blokowych. Zamiast łączyć dane w bloki, które są następnie potwierdzane jeden po drugim, Directed Acyclic Graphs (DAG) wymagają nowo dodanych danych w celu odniesienia się i walidacji danych z przeszłości. Zazwyczaj każda nowa transakcja musi odnosić się do dwóch transakcji, które miały miejsce wcześniej i je zatwierdzać. W ten sposób sieć tworzy wykres zbieżnych i potwierdzonych transakcji. Jeśli węzeł nieprawidłowo zatwierdzi przeszłą transakcję, transakcja tego węzła nie zostanie potwierdzona przez innych uczestników.
 
 Szczegółowe objaśnienie każdego z wymienionych powyżej mechanizmów konsensualnych wykracza poza zakres niniejszej książki i wymagałoby jednej lub kilku dedykowanych publikacji. Literatura na temat tych protokołów w kontekście współdzielonych ksiąg rachunkowych jest nadal skąpa, ale przyda regularnie. Jednak wiele z tych protokołów znajduje się nadal na etapie koncepcyjnym, bez odpowiedniej dokumentacji. W wielu przypadkach są one wdrażane tylko w ramach jednego projektu, czasami bez odpowiednich badań, lub bez poddania się akademickiemu procesowi wzajemnej weryfikacji.
-
-
-
-
-
-<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image7.png "image_tooltip")
-
-
-
 
 
 ### Z Tokenem czy bez Tokena?
