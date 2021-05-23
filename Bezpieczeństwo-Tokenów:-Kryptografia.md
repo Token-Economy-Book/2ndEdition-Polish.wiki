@@ -88,28 +88,15 @@ Podpisy pierścieniowe, podpisy zbiorowe i "Shamir's Secret Sharing"[^7] są prz
 
 Jeśli Alicja chce wysłać tokeny Bitcoin do Boba, użyje oprogramowania portfela, aby uwierzytelnić siebie, określić kwotę, którą chce wysłać i wskazać adres Boba. Jej oprogramowanie portfela zgłasza taką transakcję do wszystkich komputerów w sieci. Każdy komputer w sieci może teraz sprawdzić, czy transakcja jest ważna, zgodnie z zasadami sieci. Kroki są następujące:
 
-# * Alicja używa oprogramowania portfela, które zarządza jej kluczem prywatnym. Wykonując standardowe operacje matematyczne, oprogramowanie portfela może zawsze wyprowadzić jej klucz publiczny i jej adres z klucza prywatnego.
-
-# * Jeśli Alicja chce wysłać tokeny do Boba, używa swojego oprogramowania portfelowego do utworzenia transakcji, która zawiera wszystkie niezbędne szczegóły: jej klucz publiczny. Alicja musi podać adres Boba oraz liczbę tokenów, które chce wysłać. Następnie Alicja tworzy podpis cyfrowy tej transakcji, czyli hash (wykonywany przez jej oprogramowanie portfelowe).
-
-# * Aby udowodnić reszcie sieci, że jest właścicielem adresu, a tym samym tokenów, Alicja podpisuje hash swoim kluczem prywatnym (automatycznie dokonane przez jej oprogramowanie portfela).
-
-# * Alicja teraz rozgłasza tę transakcję do każdego komputera w sieci: wysyła zarówno transakcję jawną i podpisany hash (automatycznie dokonane przez jej oprogramowanie portfela)
-
-# * Każdy komputer w sieci odbierający transakcję może teraz zweryfikować jej ważność. Mogą użyć klucza publicznego Alicji, aby matematycznie zweryfikować, czy podpisany hash został rzeczywiście przez nią podpisany. Mogą użyć operacji hashowania na jej odczytywanej transakcji i otrzymają tę samą wartość hashującą. Mogą również użyć klucza publicznego Alicji, aby zweryfikować, czy podpisany hash został rzeczywiście przez nią podpisany.
-
-# * Po potwierdzeniu wszystkich tych szczegółów, w drodze konsensusu wszystkich uczestników sieci, zatwierdzone transakcje są zapisywane w bloku i hashowane. Blok ten staje się częścią zaktualizowanej księgi głównej, jeśli inne komputery w sieci potwierdzą, że numer hash na bloku jest ważny. Ten proces tworzenia nowych bloków transakcji podlega mechanizmowi konsensusu Dowodu-na-Działanie (ang. Proof-of-Work) (przeczytaj więcej o Dowodzie-na-Działanie w następnym rozdziale). 
-
-# * Wszystkie węzły sieci po utworzeniu kolejnego bloku odpowiednio zmienią swoją księgę, tak że Bob jest teraz właścicielem środków, które wysłała mu Alicja. Transakcja ta staje się częścią uniwersalnego stanu sieci Bitcoin i jest odporna na manipulacje. Informacje w księdze głównej mogą być zmieniane, ale przy zaporowo wysokich kosztach (więcej o tym, ile to kosztuje, przeczytasz w następnym rozdziale).
-
-
-
-
-
-
+* Alicja używa oprogramowania portfela, które zarządza jej kluczem prywatnym. Wykonując standardowe operacje matematyczne, oprogramowanie portfela może zawsze wyprowadzić jej klucz publiczny i jej adres z klucza prywatnego.
+* Jeśli Alicja chce wysłać tokeny do Boba, używa swojego oprogramowania portfelowego do utworzenia transakcji, która zawiera wszystkie niezbędne szczegóły: jej klucz publiczny. Alicja musi podać adres Boba oraz liczbę tokenów, które chce wysłać. Następnie Alicja tworzy podpis cyfrowy tej transakcji, czyli hash (wykonywany przez jej oprogramowanie portfelowe).
+* Aby udowodnić reszcie sieci, że jest właścicielem adresu, a tym samym tokenów, Alicja podpisuje hash swoim kluczem prywatnym (automatycznie dokonane przez jej oprogramowanie portfela).
+* Alicja teraz rozgłasza tę transakcję do każdego komputera w sieci: wysyła zarówno transakcję jawną i podpisany hash (automatycznie dokonane przez jej oprogramowanie portfela)
+* Każdy komputer w sieci odbierający transakcję może teraz zweryfikować jej ważność. Mogą użyć klucza publicznego Alicji, aby matematycznie zweryfikować, czy podpisany hash został rzeczywiście przez nią podpisany. Mogą użyć operacji hashowania na jej odczytywanej transakcji i otrzymają tę samą wartość hashującą. Mogą również użyć klucza publicznego Alicji, aby zweryfikować, czy podpisany hash został rzeczywiście przez nią podpisany.
+* Po potwierdzeniu wszystkich tych szczegółów, w drodze konsensusu wszystkich uczestników sieci, zatwierdzone transakcje są zapisywane w bloku i hashowane. Blok ten staje się częścią zaktualizowanej księgi głównej, jeśli inne komputery w sieci potwierdzą, że numer hash na bloku jest ważny. Ten proces tworzenia nowych bloków transakcji podlega mechanizmowi konsensusu Dowodu-na-Działanie (ang. Proof-of-Work) (przeczytaj więcej o Dowodzie-na-Działanie w następnym rozdziale). 
+* Wszystkie węzły sieci po utworzeniu kolejnego bloku odpowiednio zmienią swoją księgę, tak że Bob jest teraz właścicielem środków, które wysłała mu Alicja. Transakcja ta staje się częścią uniwersalnego stanu sieci Bitcoin i jest odporna na manipulacje. Informacje w księdze głównej mogą być zmieniane, ale przy zaporowo wysokich kosztach (więcej o tym, ile to kosztuje, przeczytasz w następnym rozdziale).
 
 ### Chapter References & Further Reading
-
 _* Alonso, Kurt M.: “Zero to Monero: First Edition a technical guide to a private digital currency; for beginners, amateurs, and experts”, June 26, 2018 (v1.0.0): [https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf](https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf)_
 
 _* Antonopoulos, Andreas M.: “Mastering Bitcoin: Programming the Open Blockchain”, O’Reilly, 2017_
