@@ -41,12 +41,14 @@ Inteligentne kontrakty mogą być ponadto wykorzystywane do tworzenia i zarządz
 Sieci blockchain i inteligentne kontrakty nie mają dostępu do danych spoza swojej sieci. Aby wiedzieć, co robić, inteligentny kontrakt często potrzebuje dostępu do informacji ze świata zewnętrznego, które są istotne dla porozumienia umownego, w postaci źródeł danych, zwanych również “wyroczniami” (ang. oracles). Wyrocznie te są usługami, które zasilają inteligentny kontrakt zewnętrznymi informacjami, które mogą wywołać predefiniowane działania inteligentnego kontraktu, które z kolei wywołują zmiany stanu księgi głównej. Te zewnętrzne dane pochodzą albo z oprogramowania (aplikacja Big Data), albo ze sprzętu (Internet Rzeczy).
 
 
-# Oracles programowe:
-obsługują dane informacyjne, które pochodzą ze źródeł internetowych, takich jak temperatura, ceny akcji lub towarów, czas przyjazdu samolotu lub pociągu itp.
+> Oracles programowe: obsługują dane informacyjne, które pochodzą ze źródeł internetowych, takich jak temperatura, ceny akcji lub towarów, czas przyjazdu samolotu lub pociągu itp.
 
 > Oracles sprzętowe: Niektóre inteligentne kontrakty potrzebują informacji bezpośrednio ze świata fizycznego, na przykład samochód przekraczający barierę, gdzie czujniki ruchu muszą wykryć pojazd i przesłać dane do inteligentnego kontraktu, lub czujniki RFID w branży łańcucha dostaw.
+
 > Inbound oracles: dostarczają dane ze świata zewnętrznego.
+
 > Zewnętrzne oracles: zapewniają inteligentnym kontraktom możliwość wysyłania danych do świata zewnętrznego.
+
 > Oracles oparte na konsensusie: uzyskują swoje dane z ludzkich rynków konsensusu i predykcji, takich jak "Augur" lub "Gnosis". Jednak korzystanie tylko z jednego źródła informacji może być zawodne, ponieważ rynki mogą być manipulowane; potrzebne mogą być systemy ratingowe dla wyroczni. Połączenie różnych usług wyroczni może jeszcze bardziej zwiększyć wiarygodność danych, jeśli na przykład trzy z pięciu wyroczni będą w stanie określić wynik wydarzenia.
 
 Głównym wyzwaniem związanym z wyroczniami jest to, że ludzie muszą ufać tym zewnętrznym źródłom informacji, niezależnie od tego, czy pochodzą one z witryny internetowej czy z czujnika. Ponieważ wyrocznie są usługami stron trzecich, które nie są częścią mechanizmu konsensusu blockchain, nie podlegają one podstawowym mechanizmom bezpieczeństwa, które zapewnia ta publiczna infrastruktura. Można by powielać ataki typu "man-in-the-middle" [^3] stojąc pomiędzy kontraktami a wyroczniami. Zapewnienie solidności tej "drugiej warstwy" jest niezwykle ważne. 
