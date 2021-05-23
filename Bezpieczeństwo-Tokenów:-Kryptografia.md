@@ -97,51 +97,93 @@ Jeśli Alicja chce wysłać tokeny Bitcoin do Boba, użyje oprogramowania portfe
 * Wszystkie węzły sieci po utworzeniu kolejnego bloku odpowiednio zmienią swoją księgę, tak że Bob jest teraz właścicielem środków, które wysłała mu Alicja. Transakcja ta staje się częścią uniwersalnego stanu sieci Bitcoin i jest odporna na manipulacje. Informacje w księdze głównej mogą być zmieniane, ale przy zaporowo wysokich kosztach (więcej o tym, ile to kosztuje, przeczytasz w następnym rozdziale).
 
 ### Chapter References & Further Reading
+
 _* Alonso, Kurt M.: “Zero to Monero: First Edition a technical guide to a private digital currency; for beginners, amateurs, and experts”, June 26, 2018 (v1.0.0): [https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf](https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf)_
+
 _* Antonopoulos, Andreas M.: “Mastering Bitcoin: Programming the Open Blockchain”, O’Reilly, 2017_
+
 _* Becket, B.: “Introduction to Cryptology”, Blackwell Scientific Publications, 1988_
+
 _* Ben-Sasson, Eli;Chiesa, Alessandro; Garman, Christina; Green, Matthew; Miers, Ian; Tromer, Eran; Virza, Madars: „Zerocash: Decentralized Anonymous Payments from Bitcoin“ May 18, 2014 (extended version): [http://zerocash-project.org/media/pdf/zerocash-extended-20140518.pdf](http://zerocash-project.org/media/pdf/zerocash-extended-20140518.pdf)_
+
 _* Ben-Sasson, Eli; Chiesa, Alessandro; Tromer, Eran; Virza, Madars: “Succinct Non-Interactive Zero Knowledge for a von Neumann Architecture”, February 5, 2019 (updated version): [https://eprint.iacr.org/2013/879.pdf](https://eprint.iacr.org/2013/879.pdf)_
+
 _* Boyle, David: “The Little Money Book”, Alastair Sawday Publishing, 2003_
+
 _* Buterin, Vitalik: “Bitcoin Is Not Quantum-Safe, And How We Can Fix It When Needed”: [https://bitcoinmagazine.com/articles/bitcoin-is-not-quantum-safe-and-how-we-can-fix-1375242150/](https://bitcoinmagazine.com/articles/bitcoin-is-not-quantum-safe-and-how-we-can-fix-1375242150/)_
+
 _* Buterin, Vitalik: “Privacy on the Blockchain”, January 2016: [https://blog.ethereum.org/2016/01/15/privacy-on-the-blockchain/](https://blog.ethereum.org/2016/01/15/privacy-on-the-blockchain/)_
+
 _* Castryck, Wouter: “ELLIPTIC CURVES ARE QUANTUM DEAD, LONG LIVE ELLIPTIC CURVES”, n COSIC Cryptography Blog, 31/05/2017: [https://www.esat.kuleuven.be/cosic/elliptic-curves-are-quantum-dead-long-live-elliptic-curves/](https://www.esat.kuleuven.be/cosic/elliptic-curves-are-quantum-dead-long-live-elliptic-curves/)_
+
 _* Esslinger, Bernhard: “The CrypTool Script: Cryptography, Mathematics, and More”, 10th edition, distributed with CrypTool version 1.4.30: [https://web.archive.org/web/20110722183013/http://www.cryptool.org/download/CrypToolScript-en.pdf](https://web.archive.org/web/20110722183013/http://www.cryptool.org/download/CrypToolScript-en.pdf)_
+
 _* Flannery, Sarah; Flannery, David: “In Code: A Mathematical Journey”, Workman Publishing Company, 2001_
+
 _* Goldreich, Oded: “Foundations of Cryptography” Cambridge University Press, 2001_
+
 _* Ito, Joi: “Our response to „A Cryptocurrency Without a Blockchain Has Been Built to Outperform Bitcoin“, Dec. 20, 2017: [https://www.media.mit.edu/posts/iota-response/](https://www.media.mit.edu/posts/iota-response/)_
+
 _* Katz, Jonathan; Lindell, Yehuda: “Introduction to Modern Cryptography”, Chapman & Hall/CRC, Cryptography and Network Security Series, 2nd Edition, 2014_
+
 _* Nakamoto, Satoshi: “Bitcoin: A Peer-to-Peer Electronic Cash System”, 2008: [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf)_
+
 _* Narula, Neha: “Cryptographic vulnerabilities in IOTA”, September 7, 2017[ https://medium.com/@neha/cryptographic-vulnerabilities-in-iota-9a6a9ddc4367](https://medium.com/%2540neha/cryptographic-vulnerabilities-in-iota-9a6a9ddc4367)_
+
 _* Narula, Neha:“IOTA Vulnerability Report: Cryptanalysis of the Curl Hash Function Enabling Practical Signature Forgery Attacks on the IOTA Cryptocurrency”, 7 September, 2017: [https://github.com/mit-dci/tangled-curl/blob/master/vuln-iota.md](https://github.com/mit-dci/tangled-curl/blob/master/vuln-iota.md)_
+
 _* N.N.: “Bitcoin”, Github repository: [https://github.com/bitcoin](https://github.com/bitcoin)_
+
 _* N.N.: “Bitcoin Core”, Github repository, [https://github.com/bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)_
+
 _* N.N.: “Bitcoin Core Integration”, Staging tree: [https://bitcoincore.org/en/download](https://bitcoincore.org/en/download)_
+
 _* N.N.: “Mimblewimble Protocol”, Github Archives: [https://github.com/mimblewimble/grin/blob/master/doc/intro.md](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)_
+
 _* N.N.: Monero Research Lab, Technical Resources: [https://ww.getmonero.org/resources/research-lab/](https://ww.getmonero.org/resources/research-lab/)_
+
 _* N.N.: “Post-Quantum Cryptography” Information Technology Laboratory, COMPUTER SECURITY RESOURCE CENTER: [https://csrc.nist.gov/projects/post-quantum-cryptography/round-1-submissions](https://csrc.nist.gov/projects/post-quantum-cryptography/round-1-submissions)_
+
 _* Prasanna: “Litecoin To Implement Mimblewimble”, Altcoin News, February 8, 2019: [https://cryptoticker.io/en/litecoin-implement-mimblewimble/](https://cryptoticker.io/en/litecoin-implement-mimblewimble/)_
+
 _* Rogaway, Phillip; Bellare, Mihir: “Introduction to Modern Cryptography”, May 11, 2005:[ http://web.cs.ucdavis.edu/~rogaway/classes/227/spring05/book/main.pdf](http://web.cs.ucdavis.edu/%257Erogaway/classes/227/spring05/book/main.pdf)_
+
 _* Schär, Fabian; Berentsen, Aleksander: “Bitcoin, Blockchain und Kryptoassets: Eine umfassende Einführung”, Books on Demand, 2017_
+
 _* Schor, Lukas: “On Zero-Knowledge Proofs in Blockchains”, Argon Group, March 2018:[ https://medium.com/@argongroup/on-zero-knowledge-proofs-in-blockchains-14c48cfd1dd1](https://medium.com/%2540argongroup/on-zero-knowledge-proofs-in-blockchains-14c48cfd1dd1)_
+
 _* Stallings, William: “Cryptography and Network Security: Principles and Practice”, Prentice Hall, 6th ed., 2013_
+
 _* Stolbikova, Veronika: „Can Elliptic Curve Cryptography be Trusted? A Brief Analysis of the Security of a Popular Cryptosystem“, ISACA Journal Volume 3, 2016 [https://www.isaca.org/Journal/archives/2016/volume-3/Pages/can-elliptic-curve-cryptoraphy-be-trusted.aspx](https://www.isaca.org/Journal/archives/2016/volume-3/Pages/can-elliptic-curve-cryptoraphy-be-trusted.aspx)_
+
 _* Tibco, Nelson Petracek: “What zero-knowledge proofs will do for blockchain”, Venturebeat, Dec 16, 2017: [https://venturebeat.com/2017/12/16/what-zero-knowledge-proofs-will-do-for-blockchain/](https://venturebeat.com/2017/12/16/what-zero-knowledge-proofs-will-do-for-blockchain/)_
+
 _* Wetzel, Tyler: “Understanding the Jargon of the Blockchain and Cryptocurrency World” Medium, Aug 23, 2018: [https://medium.com/@twwetzel76/understanding-the-jargon-of-the-blockchain-and-cryptocurrency-world-64b5f431bcd5](https://medium.com/@twwetzel76/understanding-the-jargon-of-the-blockchain-and-cryptocurrency-world-64b5f431bcd5)_
+
 _* Wikipedia contributors, "Cryptography," Wikipedia, The Free Encyclopedia, [https://en.wikipedia.org/wiki/Cryptography](https://en.wikipedia.org/wiki/Cryptography) (accessed Jun 10, 2017)._
+
 _* Wikipedia contributors, "Digital signature," Wikipedia, The Free Encyclopedia, [https://en.wikipedia.org/wiki/Digital_signature](https://en.wikipedia.org/wiki/Digital_signature) (accessed Jun 10, 2017)._
+
 _* Wikipedia contributors, "Cryptographic hash function," Wikipedia, The Free Encyclopedia, [https://en.wikipedia.org/wiki/Cryptographic_hash_function](https://en.wikipedia.org/wiki/Cryptographic_hash_function) (accessed Jun 10, 2017)._
+
 _* Young, Joseph: “Anonymous Cryptocurrencies: Why Edward Snowden Supports Zero-Knowledge Proofs”, January 2018: [https://journal.binarydistrict.com/anonymous-cryptocurrencies-why-edward-snowden-supports-zero-knowledge-proofs/](https://journal.binarydistrict.com/anonymous-cryptocurrencies-why-edward-snowden-supports-zero-knowledge-proofs/)_
+
 _* Bitcoin Core: [https://bitcoin.org/de/download](https://bitcoin.org/de/download)_
+
 _* Electrum: [https://electrum.org/](https://electrum.org/)_
+
 _* Ledger: [https://www.ledger.com/](https://www.ledger.com/)_
+
 _* Monero: [https://getmonero.org/](https://getmonero.org/)_
+
 _* Mimblewimble: [https://github.com/mimblewimble/grin/blob/master/doc/intro.md](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)_
+
 _* Trezor: [https://trezor.io/](https://trezor.io/)_
+
 _* Zcash: [https://z.cash/](https://z.cash/)_
 
 
-### Notes
+### Referencja Rozdziału i Dalsze Czytanie
 [^1]: Kryptografia krzywej eliptycznej zapewnia ten sam poziom bezpieczeństwa co RSA, ale wymaga mniejszej liczby obliczeń i mniejszego rozmiaru klucza, co zmniejsza wymagania dotyczące przechowywania i transmisji. Pozwala zatem na zmniejszenie wymagań dotyczących przechowywania i transmisji.
 
 [^2]: Dowody zerowej wiedzy Kryptografia pozwala na walidację informacji bez ujawniania tej informacji weryfikatorowi tej informaci.j
