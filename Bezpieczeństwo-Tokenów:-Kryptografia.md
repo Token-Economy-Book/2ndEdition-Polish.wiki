@@ -96,7 +96,7 @@ Jeśli Alicja chce wysłać tokeny Bitcoin do Boba, użyje oprogramowania portfe
 * Po potwierdzeniu wszystkich tych szczegółów, w drodze konsensusu wszystkich uczestników sieci, zatwierdzone transakcje są zapisywane w bloku i hashowane. Blok ten staje się częścią zaktualizowanej księgi głównej, jeśli inne komputery w sieci potwierdzą, że numer hash na bloku jest ważny. Ten proces tworzenia nowych bloków transakcji podlega mechanizmowi konsensusu Dowodu-na-Działanie (ang. Proof-of-Work) (przeczytaj więcej o Dowodzie-na-Działanie w następnym rozdziale). 
 * Wszystkie węzły sieci po utworzeniu kolejnego bloku odpowiednio zmienią swoją księgę, tak że Bob jest teraz właścicielem środków, które wysłała mu Alicja. Transakcja ta staje się częścią uniwersalnego stanu sieci Bitcoin i jest odporna na manipulacje. Informacje w księdze głównej mogą być zmieniane, ale przy zaporowo wysokich kosztach (więcej o tym, ile to kosztuje, przeczytasz w następnym rozdziale).
 
-### Chapter References & Further Reading
+### Referencja Rozdziału i Dalsze Czytanie
 
 _* Alonso, Kurt M.: “Zero to Monero: First Edition a technical guide to a private digital currency; for beginners, amateurs, and experts”, June 26, 2018 (v1.0.0): [https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf](https://www.getmonero.org/library/Zero-to-Monero-1-0-0.pdf)_
 
@@ -183,7 +183,7 @@ _* Trezor: [https://trezor.io/](https://trezor.io/)_
 _* Zcash: [https://z.cash/](https://z.cash/)_
 
 
-### Referencja Rozdziału i Dalsze Czytanie
+### Notas
 [^1]: Kryptografia krzywej eliptycznej zapewnia ten sam poziom bezpieczeństwa co RSA, ale wymaga mniejszej liczby obliczeń i mniejszego rozmiaru klucza, co zmniejsza wymagania dotyczące przechowywania i transmisji. Pozwala zatem na zmniejszenie wymagań dotyczących przechowywania i transmisji.
 
 [^2]: Dowody zerowej wiedzy Kryptografia pozwala na walidację informacji bez ujawniania tej informacji weryfikatorowi tej informaci.j
