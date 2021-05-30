@@ -175,7 +175,7 @@ Ekonomia behawioralna zakłada, że racjonalność jednostek i instytucji jest "
 [^5]:
 Jednak w niektórych krajach, jak np. w Austrii, w literaturze prawniczej pojawiają się tendencje, aby postrzegać DAO jako spółkę cywilną, "Gesellschaften bürgerlichen Rechts (GesBR)" zgodnie z §§ 1175 ABGB. Spółka cywilna to związek osób fizycznych lub przedsiębiorstw, które łączą się w celu osiągnięcia wspólnego celu. Zaleca się zawarcie pisemnej umowy spółki, jednak nie jest ona obowiązkowa. Wszyscy wspólnicy odpowiadają swoim majątkiem prywatnym za zobowiązania zaciągnięte przez wspólne przedsiębiorstwo. Nawet jeśli zakwalifikować DAO jako GesBR, to nadal pozostaje wiele nierozwiązanych problemów (np. odpowiedzialność solidarna).
 
-**Translations of the footnotes is imcomplete. All English Footnotes** (ignore numbering!):
+**The translations of the footnotes is incomplete. Find all original English footnotes here** (pls ignore numbering!):
 
 [^1]:
 "Governance“ is a political science term that refers to the rules, norms, and actions of how people interact within a community or organization - whether formal or informal.
