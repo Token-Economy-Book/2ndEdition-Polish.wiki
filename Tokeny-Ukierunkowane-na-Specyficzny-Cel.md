@@ -1,4 +1,4 @@
-Tokeny ukierunkowane na cel / tokeny celowe
+# Tokeny ukierunkowane na cel / tokeny celowe
 
 > _Tokeny celowe zachęcają do indywidualnego zachowania, które przyczynia się do osiągnięcia wspólnego celu. Tym zbiorowym celem może być dobro publiczne lub redukcja negatywnych efektów zewnętrznych na rzecz dobra wspólnego. Tokeny celowe wprowadzają nową formę zbiorowego tworzenia wartości bez tradycyjnych pośredników. Stanowią one alternatywę dla konwencjonalnego systemu ekonomicznego, który w przeważającej mierze zachęca do tworzenia indywidualnej wartości w formie dóbr prywatnych._
 
