@@ -136,8 +136,6 @@ Tokeny oparte na celu stanowią alternatywę dla konwencjonalnych systemów ekon
 > Protokoły, które rządzą autonomiczną siecią podmiotów, w tym ich zasady, agenci, węzły, tokeny i struktury zarządzania, przypominają państwa narodowe, a nie firmy. Trzeba zatem przeanalizować narzędzia, których państwa narodowe używają do modelowania zachowań swoich agentów: makroekonomię, mikroekonomię, a w szczególności ekonomię behawioralną, finanse behawioralne, behawioralną teorię gier oraz niektóre szkoły heterodoksyjne, takie jak ekonomia instytucjonalna, ekonomia ekologiczna i ekonomia złożoności.
 
 
-
-
 ### Referencja Rozdziału i Dalsze Czytanie
 
 * Aggarwal, Raj: „Animal Spirits in Financial Economics: A Review of Deviations from Economic Rationality“. International Review of Financial Analysis, 32 (1): 179–87, 2014
