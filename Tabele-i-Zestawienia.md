@@ -1,5 +1,5 @@
 Part1
-~
+
 * History of the Web
 * Client-Server Internet
 * Data Monopoly vs. Data Sovereignty
@@ -23,7 +23,7 @@ Part1
 * History of Identities
 
 Part 2
-~
+
 * Smart Contracts 
 * Aspects of Smart Contract
 * Buying a Car in the Web2 
@@ -40,18 +40,18 @@ Part 2
 * Transferability Perspective
 
 Part 3
-~
+
 * Atomic Swaps
 * P2P Token Sales
 * Comparison of Fundraising Methods
 * History of Token Sales
 
 Part 4
-~
+
 * Token Engineering
 * Token Engineering Aspects
 
 Annex
-~
+
 * State Channels
 * Side Chains
