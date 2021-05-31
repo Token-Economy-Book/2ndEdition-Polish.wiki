@@ -109,8 +109,7 @@ Chociaż protokoły pożyczek P2P stwarzają nowe, ekscytujące możliwości, sc
 * Uniswap: https://uniswap.io/
 
 
-
-### Footnotes
+### Footnotes (Polish translation and markers in text above are missing)
 
 [^1]:
 The reality in the near future, however, could be more complex due to regulatory requirements, which will, very likely, oversee this still nascent scene.
