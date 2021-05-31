@@ -1,14 +1,8 @@
-> _One of the greatest challenges of a distributed consensus like Proof-of-Work is that, while it makes the network safe, it does not scale well. This is due to the trade-off between decentralization, security, and scalability._
-
-_Disclaimer: Research and development around scalability solutions is subject to current events. This chapter will give a general overview, but is by far not complete in outlining all possible solutions and/or their tradeoffs._
- 
 # Rozwiązania dla skalowalności
 
+> _Jednym z największych wyzwań związanych z konsensusem rozproszonym, takim jak Proof-of-Work, jest to, że choć czyni on sieć bezpieczną, nie jest dobrze skalowalny. Wynika to z kompromisu pomiędzy decentralizacją, bezpieczeństwem i skalowalnością._
 
-# Jednym z największych wyzwań związanych z konsensusem rozproszonym, takim jak Proof-of-Work, jest to, że choć czyni on sieć bezpieczną, nie jest dobrze skalowalny. Wynika to z kompromisu pomiędzy decentralizacją, bezpieczeństwem i skalowalnością. \
-~
-
-Zastrzeżenie: Badania i rozwój w zakresie rozwiązań skalowalności są uzależnione od bieżących wydarzeń. Ten rozdział daje ogólny przegląd, ale nie wyczerpuje wszystkich możliwych rozwiązań i/lub ich kompromisów.  
+_Zastrzeżenie: Badania i rozwój w zakresie rozwiązań skalowalności są uzależnione od bieżących wydarzeń. Ten rozdział daje ogólny przegląd, ale nie wyczerpuje wszystkich możliwych rozwiązań i/lub ich kompromisów._
 
 Trylemat skalowalności" opisuje kompromis pomiędzy decentralizacją, bezpieczeństwem i skalowalnością w konsensusie rozproszonym.  Decentralizacja jest założeniem sieci rozproszonej, bezpieczeństwo jest najważniejszym aspektem, gdy sieć obejmuje zbiór niezaufanych aktorów, a skalowalność odnosi się do liczby transakcji, które system może przetworzyć w ciągu sekundy. Aby umożliwić wysoki stopień włączenia słabszych obliczeniowo węzłów, rozmiar bloku w sieci Proof-of-Work jest ograniczony, a bloki są tworzone z opóźnieniem. W przeciwnym razie, ponieważ większe bloki są trudniejsze do przetworzenia, opóźnienia w sieci uniemożliwiłyby słabszym węzłom udział w procesie tworzenia bloków. Takie ograniczenia zmniejszają jednak ilość transakcji, które mogą zostać zatwierdzone w danym przedziale czasowym, w wyniku czego mechanizmy Proof-of-Work są bezpieczne, ale nie są dobrze skalowalne. We wczesnych dniach sieci blockchain, skalowalność była rzadko poruszana przez społeczność deweloperów, ponieważ ruch w tych sieciach był wciąż niewielki. Obecnie skalowalność publicznych sieci blockchain jest jednym z głównych wąskich gardeł masowej adopcji, a także jedną z najczęściej opracowywanych kwestii badawczo-rozwojowych.
 
