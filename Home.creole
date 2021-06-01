@@ -1,6 +1,6 @@
 **Ekonomia Tokenów: Jak Web3 zmienia Internet**
 
-Token Economy: How the Web3 reinvents the Internet.
+Translated from "Token Economy: How the Web3 reinvents the Internet"<br>
 Second edition, first amended printing, Nov 2020. The first edition was published by BlockchainHub Berlin https://blockchainhub.net in June 2019 under the title “Token Economy: How Blockchain & Smart contracts revolutionize the Economy” and had two amended editions.
 
 The full text of the Polish version is now online, but some graphics and citations have not yet been translated. If you are interested in conducting the final copy edit of the Polish version and translate the missing footnotes and graphics, please contact shermin@token.kitchen.
