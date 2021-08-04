@@ -1,5 +1,5 @@
 Tokeny są dla Web3 tym, czym dla Web1 były strony internetowe. 
-Wraz z pojawieniem się WWW w 1991 roku, Tim Berner Lee wprowadził nowy standard, który pozwolił nam na tworzenie atrakcyjnych wizualnie stron internetowych z zaledwie kilkoma liniami kodu, oraz na surfowanie po Internecie za pomocą następujących linków, zamiast używania liniowych poleceń interfejsowych. 
+Wraz z pojawieniem się WWW w 1991 roku, Tim Berners-Lee wprowadził nowy standard, który pozwolił nam na tworzenie atrakcyjnych wizualnie stron internetowych z zaledwie kilkoma liniami kodu, oraz na surfowanie po Internecie za pomocą następujących linków, zamiast używania liniowych poleceń interfejsowych. 
 Na początku lat 90-tych większość ludzi nie wiedziała, jak kodować HTML, ani jak tworzyć atrakcyjne, wartościowe i przyjazne dla użytkownika strony internetowe. Prawie dziesięć lat zajęło nam nauczenie się, jak korzystać ze stron internetowych wykraczając poza zakres internetowych wskazówek i internetowych informacji, a kiedy już to zrobiliśmy, to pojawiła się sieć Web2. 
 W porównaniu z tamtymi początkami sieci, jesteśmy obecnie na bardzo podobnym etapie jeśli chodzi o zrozumienie  tego, co możemy potencjalnie zrobić z kryptograficznymi tokenami. 
 Podczas gdy łatwe stało się stworzenie tokena z kilkoma liniami kodu, zrozumienie, jak stosować te tokeny, jest wciąż niejasne. 
